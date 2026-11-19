@@ -1,0 +1,15 @@
+Process,Name,Department,Owner,Impact4h,Impact1d,Impact3d,Impact1w,Regulatory,DataLossTolerance,PeakPeriods,LastBIA,SignedOff,MinimumStaff,AltSite
+P01,Client order execution,Trading,Laura Pérez,severe,severe,severe,severe,yes,5 min,Market hours,2026-06-12,yes,6 traders,yes
+P02,Payments processing,Operations,Andrés Vidal,major,severe,severe,severe,yes,0,Month end,2026-06-20,yes,3,yes
+P03,Settlement and reconciliation,Operations,Andrés Vidal,moderate,major,severe,severe,yes,1 h,T+1 cut-off,2026-05-08,yes,2,yes
+P04,Regulatory transaction reporting,Compliance,Irene Castro,minor,moderate,major,severe,yes,4 h,Daily deadline,2025-09-15,yes,1,yes
+P05,Client onboarding,Sales,Diego Romero,minor,minor,moderate,major,no,1 d,,2026-04-02,no,2,yes
+P06,Client service desk,Client services,Nuria Campos,moderate,major,severe,severe,no,1 h,Market open,2026-07-01,yes,4,no
+P07,Treasury cash management,Finance,Pablo Ruiz,moderate,severe,severe,severe,yes,1 h,Daily cut-off,2026-03-18,yes,2,yes
+P08,Payroll,HR,Beatriz León,none,minor,moderate,major,yes,1 d,Last week of month,2026-02-10,yes,1,yes
+P09,Email and collaboration,IT,Raúl Ortega,moderate,major,severe,severe,no,1 h,,2026-08-25,yes,,yes
+P10,Client portal,Digital,Marta Gil,major,severe,severe,severe,yes,15 min,Market hours,2026-09-03,yes,2,yes
+P11,Market risk calculation,Risk,Elena Sanz,moderate,major,severe,severe,yes,4 h,End of day,2026-07-14,yes,2,yes
+P12,Procurement,Finance,Teresa Gómez,none,minor,minor,moderate,no,,,2026-01-20,yes,1,yes
+P13,Internal audit,Audit,Hugo Ferrer,none,none,minor,minor,no,1 w,,2026-03-02,yes,,yes
+P14,Marketing website,Marketing,Sara Molina,none,minor,minor,moderate,no,1 d,,2026-05-19,yes,,yes

@@ -1,0 +1,37 @@
+{
+  "organisation": "Litware Financial Services",
+  "review_date": "2026-11-19",
+  "previous_score": 76.9,
+  "intolerable": 4,
+  "beyond": 336,
+  "rto_factor": 0.5,
+  "tiers": [
+    [
+      4,
+      1
+    ],
+    [
+      24,
+      2
+    ],
+    [
+      72,
+      3
+    ]
+  ],
+  "test_months": {
+    "1": 6,
+    "2": 12,
+    "3": 24,
+    "4": 36
+  },
+  "bia_months": 12,
+  "evidence_months": 12,
+  "replication_late": 2,
+  "owners": {
+    "bcm": "Sofía Marín (Business continuity)",
+    "it": "Raúl Ortega (IT service continuity)",
+    "procurement": "Teresa Gómez (Procurement)",
+    "hr": "Beatriz León (HR)"
+  }
+}

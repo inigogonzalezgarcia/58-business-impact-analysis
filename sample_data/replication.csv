@@ -1,0 +1,6 @@
+VMName,State,Health,FrequencySec,LastReplicationTime,ReplicaServer
+OMS-APP-01,Replicating,Normal,300,2026-11-19 07:58:12,HV-BCN-03
+OMS-DB-01,Replicating,Normal,300,2026-11-19 07:57:40,HV-BCN-03
+PORTAL-WEB-01,Replicating,Normal,300,2026-11-19 07:56:05,HV-BCN-04
+RISK-01,Replicating,Normal,300,2026-11-19 07:55:30,HV-BCN-04
+RISK-02,Error,Critical,300,2026-11-18 21:10:44,HV-BCN-04

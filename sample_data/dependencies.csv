@@ -1,0 +1,30 @@
+Process,Type,Name
+P01,service,OMS
+P01,service,MDF
+P01,supplier,Contoso Market Data
+P01,site,Madrid trading floor
+P02,service,PAY
+P02,supplier,Fabrikam Payments Bureau
+P02,person,Marta Ríos
+P03,service,SET
+P03,person,Jorge Ibarra
+P04,service,REP
+P04,service,Trade surveillance
+P05,service,CRM
+P05,service,DMS
+P05,supplier,Proseware CRM
+P06,service,TEL
+P06,service,CRM
+P06,service,M365
+P06,supplier,Northwind Telecom
+P06,site,Madrid office
+P07,service,TRS
+P08,supplier,Adatum Payroll
+P09,service,M365
+P09,service,AD
+P10,service,PORTAL
+P11,service,RISK
+P11,person,Elena Sanz
+P12,service,M365
+P13,service,DMS
+P14,service,WEB

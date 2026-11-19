@@ -1,0 +1,20 @@
+Service,Name,Owner,Tier,RTOClaimed,BackupInterval,DependsOn,DRMethod,VMs,LastDRTest,TestedRTO,TestResult
+NET,Network core (Madrid–Barcelona),Network team,1,1 h,,,Dual site,,2026-09-20,1 h,pass
+AD,Active Directory,Infrastructure team,1,1 h,continuous,NET,Domain controllers at both sites,,2026-06-15,1.5 h,pass
+SQL,SQL Server cluster,Database team,1,1 h,15 min,AD; NET,Availability group across sites,,2026-08-14,2 h,pass
+OMS,Order management system,Trading IT,1,1 h,,AD; NET,Hyper-V Replica,OMS-APP-01; OMS-DB-01,2026-05-10,1.5 h,pass
+MDF,Market data feed,Trading IT,1,30 min,,NET,Active-active,,2026-10-02,30 min,pass
+PAY,Payments hub,Payments IT,1,2 h,15 min,SQL; AD; NET,Restore from backup,,,,
+SET,Settlement application,Operations IT,2,8 h,1 h,SQL; FS,Restore from backup,,2026-03-03,10 h,partial
+FS,File shares,Infrastructure team,3,24 h,24 h,AD,Restore from backup,,,,
+REP,Regulatory reporting platform,Compliance IT,3,24 h,4 h,SQL,Restore from backup,,2025-10-20,20 h,pass
+CRM,CRM (SaaS),Sales IT,3,8 h,24 h,,Vendor,,,,
+DMS,Document management,Infrastructure team,4,72 h,24 h,AD; FS,Restore from backup,,2026-02-10,,fail
+TEL,Contact centre telephony,Unified communications,2,4 h,,NET,Cloud with local failover,,2026-07-01,3 h,pass
+M365,Microsoft 365,Workplace team,2,4 h,1 h,AD,"Vendor, third-party backup",,2026-04-20,2 h,pass
+TRS,Treasury system,Finance IT,2,6 h,1 h,SQL,Restore from backup,,2026-04-22,5 h,pass
+PORTAL,Client portal,Digital team,1,1 h,,API; SQL; NET,Hyper-V Replica,PORTAL-WEB-01,2026-09-01,45 min,pass
+API,API gateway,Digital team,2,1 h,,NET,Active-passive,,2026-09-01,1 h,pass
+RISK,Risk engine,Risk IT,2,4 h,4 h,SQL,Hyper-V Replica,RISK-01; RISK-02,2026-10-15,3 h,pass
+WEB,Marketing website (SaaS),Marketing,4,24 h,24 h,,Vendor,,,,
+BI,Management reporting,Finance IT,4,72 h,24 h,SQL,Restore from backup,,2025-12-01,48 h,pass

@@ -1,0 +1,6 @@
+Supplier,Provides,ContractRecovery,BCPEvidence,ExitPlan
+Contoso Market Data,Price feeds,1 h,2026-05-04,yes
+Fabrikam Payments Bureau,Payment network access,4 h,2026-03-01,yes
+Northwind Telecom,Contact centre lines,8 h,2025-06-10,no
+Adatum Payroll,Payroll service,72 h,,no
+Proseware CRM,CRM platform,8 h,2026-09-01,yes
